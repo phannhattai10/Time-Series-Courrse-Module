@@ -23,14 +23,14 @@ Dùng kiểm định ADF để đánh giá tính dừng và chọn bậc sai ph�
 
 Mở từng notebook bằng Python 3 trong Jupyter và chạy từ trên xuống. Mỗi bài đọc trực tiếp CSV trong [data](data/) và lưu lại PNG khi chạy ô vẽ. Các thư viện cần dùng gồm NumPy, pandas, Matplotlib và statsmodels.
 
-| Bài | Notebook | Nội dung |
-|---|---|---|
-| 1 | [Khám phá a10](notebook/Ex1_a10.ipynb) | Lịch tháng, xu hướng, biến động và mùa vụ |
-| 2 | [ADF trên chuỗi gốc](notebook/Ex2_a10.ipynb) | Giả thuyết, thống kê kiểm định, p-value và mốc tới hạn |
-| 3 | [Sai phân](notebook/Ex3_a10.ipynb) | So sánh sai phân tháng và sai phân kết hợp mùa vụ |
-| 4 | [ACF và PACF](notebook/Ex4_a10.ipynb) | Nhận dạng bậc trên tập huấn luyện |
-| 5 | [ARIMA cho a10](notebook/Ex5_a10.ipynb) | Hai ARIMA, đối chiếu thêm SARIMA, chẩn đoán và đánh giá |
-| Nâng cao | [SARIMA cho AirPassengers](notebook/Ex6_airline_passengers.ipynb) | Dự báo trên thang log, đối chiếu ARIMA trên đơn vị gốc |
+| Bài | Notebook | Tài liệu Word | Nội dung |
+|---|---|---|---|
+| 1 | [Khám phá a10](notebook/Ex1_a10.ipynb) | [Đọc bài](docs/Ex1_a10.docx) | Lịch tháng, xu hướng, biến động và mùa vụ |
+| 2 | [ADF trên chuỗi gốc](notebook/Ex2_a10.ipynb) | [Đọc bài](docs/Ex2_a10.docx) | Giả thuyết, thống kê kiểm định, p-value và mốc tới hạn |
+| 3 | [Sai phân](notebook/Ex3_a10.ipynb) | [Đọc bài](docs/Ex3_a10.docx) | So sánh sai phân tháng và sai phân kết hợp mùa vụ |
+| 4 | [ACF và PACF](notebook/Ex4_a10.ipynb) | [Đọc bài](docs/Ex4_a10.docx) | Nhận dạng bậc trên tập huấn luyện |
+| 5 | [ARIMA cho a10](notebook/Ex5_a10.ipynb) | [Đọc bài](docs/Ex5_a10.docx) | Hai ARIMA, đối chiếu thêm SARIMA, chẩn đoán và đánh giá |
+| Nâng cao | [SARIMA cho AirPassengers](notebook/Ex6_airline_passengers.ipynb) | [Đọc bài](docs/Ex6_airline_passengers.docx) | Dự báo trên thang log, đối chiếu ARIMA trên đơn vị gốc |
 
 Xem hình của [a10](figures/a10/) và [AirPassengers](figures/airline_passengers/).
 
