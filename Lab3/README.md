@@ -18,10 +18,10 @@ Trước khi tạo biến trễ, hãy sắp xếp theo Datetime và kiểm tra c
 
 ## Notebook thực hành
 
-| Bài | Nội dung | Biểu đồ |
-|---|---|---|
-| [Cơ bản](notebook/Ex1_AEP_hourly.ipynb) | 7 bước dự báo trước một giờ, độ quan trọng của biến trễ, ảnh hưởng của số lag và 3 câu hỏi trong đề | [4 hình](figures/basic/) |
-| [Nâng cao](notebook/Ex2_AEP_hourly.ipynb) | Thống kê trượt, TimeSeriesSplit, Random Forest và dự báo đệ quy 24 giờ | [5 hình](figures/advanced/) |
+| Bài | Tài liệu | Nội dung | Biểu đồ |
+|---|---|---|---|
+| [Cơ bản](notebook/Ex1_AEP_hourly.ipynb) | [Word, 8 trang](docs/Ex1_AEP_hourly.docx) | 7 bước dự báo trước một giờ, độ quan trọng của biến trễ, ảnh hưởng của số lag và 3 câu hỏi trong đề | [4 hình](figures/basic/) |
+| [Nâng cao](notebook/Ex2_AEP_hourly.ipynb) | [Word, 8 trang](docs/Ex2_AEP_hourly.docx) | Thống kê trượt, TimeSeriesSplit, Random Forest và dự báo đệ quy 24 giờ | [5 hình](figures/advanced/) |
 
 Mỗi bài chạy độc lập. Mở notebook bằng Jupyter, chọn kernel Python 3 rồi chạy từ đầu. Nếu thiếu thư viện, cài trong kernel bằng `%pip install numpy pandas matplotlib scikit-learn xgboost` và khởi động lại kernel. Khi chạy các ô vẽ, ảnh PNG sẽ được lưu lại trong thư mục tương ứng.
 
