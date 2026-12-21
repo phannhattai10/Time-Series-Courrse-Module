@@ -8,6 +8,23 @@ So sánh VAR, XGBoost và LSTM trên chuỗi đa biến. Đánh giá sai số d�
 - notebook/ — Mã xử lý dữ liệu, phân tích và trực quan hóa.
 - figures/ — Biểu đồ xuất từ notebook của bài thực hành.
 
+## Chạy hai notebook
+
+| Bài | Phạm vi | Biểu đồ |
+|---|---|---|
+| [01 · Phụ tải và thời tiết](notebook/Ex1_electricity_weather.ipynb) | VAR, XGBoost, LSTM dự báo một giờ tới và trả lời sáu câu hỏi mục 11 | [5 hình](figures/basic/) |
+| [02 · METR-LA](notebook/Ex2_METR_LA.ipynb) | LSTM dự báo đồng thời 207 trạm trước 15, 30 và 60 phút | [4 hình](figures/advanced/) |
+
+Dùng Python 3.12 và cài các thư viện trong môi trường của kernel.
+
+```bash
+python -m pip install jupyterlab numpy pandas pyarrow matplotlib scikit-learn statsmodels "xgboost>=2" torch
+```
+
+Mở từng notebook trong Jupyter, chọn **Restart Kernel and Run All Cells**. Mỗi bài chạy độc lập trên CPU, ghi lại hình PNG và đối chiếu RMSE, MAE, MAPE với scikit-learn. Các bảng và hình đã được lưu trong notebook để có thể đọc ngay trên GitHub. Kết quả huấn luyện có thể thay đổi nhẹ theo phiên bản thư viện.
+
+Cả hai bài chia theo thời gian 70/15/15 và chỉ ước lượng tham số chuẩn hóa trên train. Bài giao thông coi tốc độ 0 là thiếu, chỉ điền đầu vào và loại nhãn 0 khi tính sai số.
+
 ## Dữ liệu cho [đề Lab 4](topic/Lab%204.pdf)
 
 | Phần | Tệp dùng trực tiếp | Kích thước và tần suất |
