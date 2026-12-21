@@ -6,3 +6,17 @@ Phân tích ACF/PACF, so sánh với nhiễu trắng và tách xu hướng, mùa
 - docs/ — Ghi chú giải thích kiến thức và cách đọc kết quả.
 - data/ — Dữ liệu dùng để phân tích.
 - notebook/ — Mã xử lý dữ liệu, phân tích và trực quan hóa.
+- figures/ — Biểu đồ PNG theo từng bộ dữ liệu, gồm airpassengers/ và daily_min_temperatures/.
+
+## Chạy lại bài thực hành
+
+Mở một notebook trong notebook/ bằng Jupyter với Python 3, cài numpy, pandas, matplotlib và statsmodels nếu cần. Chọn Restart Kernel and Run All Cells để chạy từ đầu. Mỗi ô vẽ tự tạo thư mục đích và lưu lại ảnh PNG cùng tên ở 160 dpi. Giữ cả hai tệp CSV trong data/ vì bài 2 về nhiệt độ cũng so sánh ACF với AirPassengers.
+
+## Nội dung theo đề
+
+1. Khám phá dữ liệu và phân tích ACF/PACF đến 40 độ trễ.
+2. Mô phỏng 1.000 điểm nhiễu trắng và đối chiếu ACF với dải 95%.
+3. Phân rã STL theo tháng và kiểm tra phần dư.
+4. So sánh hai cách điền dữ liệu thiếu, sàng lọc ngoại lệ và vẽ trước, sau xử lý.
+5. Vẽ chuỗi, thống kê trượt 12 bước, đồ thị mùa vụ và bản đồ nhiệt.
+6. Tổng hợp kết quả và đánh giá khả năng dự báo trước một bước.
