@@ -6,3 +6,4 @@ So sánh VAR, XGBoost và LSTM trên chuỗi đa biến. Đánh giá sai số d�
 - docs/ — Ghi chú giải thích kiến thức và cách đọc kết quả.
 - data/ — Dữ liệu dùng để phân tích.
 - notebook/ — Mã xử lý dữ liệu, phân tích và trực quan hóa.
+- figures/ — Biểu đồ xuất từ notebook của bài thực hành.

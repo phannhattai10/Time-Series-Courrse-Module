@@ -2,11 +2,22 @@
 
 Phân tích ACF/PACF, so sánh với nhiễu trắng và tách xu hướng, mùa vụ, phần dư. Kiểm tra dữ liệu thiếu và ngoại lệ trước khi đánh giá khả năng dự báo.
 
-- topic/ — Đề bài gốc (Lab 1.png) và hình minh họa.
+- topic/ — Đề bài gốc (Lab 1.png và Lab 1.pdf) và hình minh họa.
 - docs/ — Ghi chú giải thích kiến thức và cách đọc kết quả.
 - data/ — Dữ liệu dùng để phân tích.
 - notebook/ — Mã xử lý dữ liệu, phân tích và trực quan hóa.
 - figures/ — Biểu đồ PNG theo từng bộ dữ liệu, gồm airpassengers/ và daily_min_temperatures/.
+
+## Tài liệu và mã theo bài
+
+| Bài | AirPassengers | Nhiệt độ Melbourne |
+|---|---|---|
+| 1. ACF và PACF | [Word](docs/Ex1_airpassengers.docx) / [Notebook](notebook/Ex1_airpassengers.ipynb) | [Word](docs/Ex1_daily_min_temperatures.docx) / [Notebook](notebook/Ex1_daily_min_temperatures.ipynb) |
+| 2. Nhiễu trắng | [Word](docs/Ex2_airpassengers.docx) / [Notebook](notebook/Ex2_airpassengers.ipynb) | [Word](docs/Ex2_daily_min_temperatures.docx) / [Notebook](notebook/Ex2_daily_min_temperatures.ipynb) |
+| 3. Phân rã STL | [Word](docs/Ex3_airpassengers.docx) / [Notebook](notebook/Ex3_airpassengers.ipynb) | [Word](docs/Ex3_daily_min_temperatures.docx) / [Notebook](notebook/Ex3_daily_min_temperatures.ipynb) |
+| 4. Chất lượng dữ liệu | [Word](docs/Ex4_airpassengers.docx) / [Notebook](notebook/Ex4_airpassengers.ipynb) | [Word](docs/Ex4_daily_min_temperatures.docx) / [Notebook](notebook/Ex4_daily_min_temperatures.ipynb) |
+| 5. Đọc biểu đồ | [Word](docs/Ex5_airpassengers.docx) / [Notebook](notebook/Ex5_airpassengers.ipynb) | [Word](docs/Ex5_daily_min_temperatures.docx) / [Notebook](notebook/Ex5_daily_min_temperatures.ipynb) |
+| 6. Đánh giá dự báo | [Word](docs/Ex6_airpassengers.docx) / [Notebook](notebook/Ex6_airpassengers.ipynb) | [Word](docs/Ex6_daily_min_temperatures.docx) / [Notebook](notebook/Ex6_daily_min_temperatures.ipynb) |
 
 ## Chạy lại bài thực hành
 
