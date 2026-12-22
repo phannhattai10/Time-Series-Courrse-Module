@@ -43,15 +43,21 @@ python3.12 -m venv ../.venv-timeseries
 source ../.venv-timeseries/bin/activate
 ```
 
-### 2. Cài thư viện trong môi trường vừa kích hoạt
+### 2. Cài thư viện từ requirements.txt
+
+Từ thư mục chứa [requirements.txt](requirements.txt), chạy các lệnh sau trong môi trường vừa kích hoạt. Chỉ cần cài một lần cho cả 4 lab.
 
 ```bash
 python -m pip install --upgrade pip
-python -m pip install jupyterlab ipykernel numpy pandas matplotlib statsmodels scikit-learn "xgboost>=2" torch pyarrow
+python -m pip install -r requirements.txt
 python -m pip check
 ```
 
-Lab 1 và 2 dùng NumPy, pandas, Matplotlib và statsmodels. Lab 3 thêm scikit-learn và XGBoost. Lab 4 dùng thêm PyTorch cho LSTM và PyArrow để đọc Parquet. Nếu chỉ học ba lab đầu, có thể bỏ `torch` và `pyarrow` để giảm dung lượng tải.
+Nếu `pip check` báo `No broken requirements found.` thì các gói đã cài thỏa mãn các phụ thuộc đã khai báo. Khi cập nhật repo, chạy lại lệnh cài với `-r requirements.txt` nếu tệp này thay đổi.
+
+- **Mở và chạy notebook** bằng JupyterLab và IPython kernel. NBClient và nbformat hỗ trợ chạy tự động và kiểm tra cấu trúc notebook.
+- **Lab 1–2** dùng NumPy, pandas, Matplotlib, SciPy và statsmodels để khám phá chuỗi và xây dựng mô hình thống kê.
+- **Lab 3–4** dùng thêm scikit-learn và XGBoost. Lab 4 dùng PyTorch cho LSTM và PyArrow để đọc Parquet. PyTorch có thể mất nhiều thời gian tải. Cả hai bài đều chạy được trên CPU.
 
 ### 3. Mở JupyterLab
 
@@ -120,7 +126,7 @@ Hai bài chia dữ liệu theo thời gian thành 70% huấn luyện, 15% chọn
 
 | Hiện tượng | Cách kiểm tra |
 |---|---|
-| `ModuleNotFoundError` | Chạy `import sys` rồi `print(sys.executable)` trong notebook. Nếu đường dẫn không thuộc môi trường vừa tạo, đổi kernel. Nếu còn thiếu gói, cài bằng `%pip install tên_gói` trong kernel rồi khởi động lại. |
+| `ModuleNotFoundError` | Chạy `import sys` rồi `print(sys.executable)` trong notebook. Nếu đường dẫn không thuộc môi trường vừa tạo, đổi kernel. Cài lại từ thư mục gốc bằng `python -m pip install -r requirements.txt` trong môi trường đã kích hoạt rồi khởi động lại kernel. |
 | `FileNotFoundError` | Kiểm tra tệp trong `LabN/data/` của đúng lab. Nếu chỉ tải riêng notebook, hãy tải cả repo và mở lại tệp trong thư mục `notebook/`. |
-| Không đọc được `METR-LA.parquet` | Chạy `%pip install pyarrow` trong notebook, khởi động lại kernel và chạy từ đầu. |
+| Không đọc được `METR-LA.parquet` | Kiểm tra PyArrow bằng `python -m pip show pyarrow` trong môi trường vừa tạo và xác nhận notebook dùng đúng kernel. |
 | Huấn luyện LSTM lâu hoặc thiếu RAM | Chạy từng notebook Lab 4 trên CPU, tắt kernel của bài trước để giải phóng bộ nhớ. Thời gian chạy và kết quả có thể thay đổi theo phần cứng và phiên bản thư viện. |
